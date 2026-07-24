@@ -1,0 +1,36 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Whistle.sf2
+// Author    : Simone Piervergili, SFZ conversion by Yingchun Soul
+// Copyright : Libre
+// Date      : 2026/07/25
+// Comment   : 
+
+<group>
+ampeg_release=0.300062
+loop_mode=loop_continuous
+ampeg_attack=0.001
+amplfo_freq=8.176
+fillfo_freq=8.176
+pitchlfo_freq=8.176
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\Whistle C6.wav
+volume=3
+lokey=0 hikey=85
+pitch_keycenter=84
+offset=0
+end=44918
+loop_start=31373
+loop_end=44910
+
+<region>
+sample=samples\Whistle E6.wav
+volume=3
+lokey=86 hikey=127
+pitch_keycenter=88
+offset=0
+end=39253
+loop_start=20634
+loop_end=39245
